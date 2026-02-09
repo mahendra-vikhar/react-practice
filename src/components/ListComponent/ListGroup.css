@@ -1,0 +1,21 @@
+.ListGroupClass {
+    margin: 1rem;
+    width: 250px;
+}
+
+.ListGroupClass ul li {
+    padding: 10px 5px;
+    border-bottom: 1px dashed #dbdbdb;
+}
+
+.ListGroupClass ul li::after {
+    content: "›";
+    font-size: 28px;
+    margin-top: -12px;
+    right: 5px;
+    position: absolute;
+}
+
+.ListGroupClass ul li:last-child {
+    border-bottom: none;
+}
